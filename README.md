@@ -23,6 +23,7 @@ Additions & Fixes so far
   - BBK (步步高)
   - Dragon 32/64
   - GameTank
+  - HBMAME
   - Native32
   - Pymo
   - Vircon32
