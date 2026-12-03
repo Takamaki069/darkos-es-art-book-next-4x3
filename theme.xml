@@ -118,18 +118,18 @@ license:       creative commons CC-BY-NC-SA
             <color>${statusBarIconColor}</color>
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>0.031</fontSize>
-            <pos>0.0133 0.0053</pos>
+            <pos>0.80 0.0053</pos>
             <size>0.18 0.058</size>
             <zIndex>50</zIndex>
-            <alignment>left</alignment>
+            <alignment>right</alignment>
             <verticalAlignment>center</verticalAlignment>
         </text>
         <batteryIndicator name="batteryIndicator">
             <color>${statusBarIconColor}</color>
             <fontSize>0.031</fontSize>
             <itemSpacing>0.02</itemSpacing>
-            <pos>0.941 0.0087</pos>
-            <size>0.39 0.059</size>
+            <pos>0.0133 0.0087</pos>
+            <size>0.25 0.059</size>
             <alignment>left</alignment>
             <networkIcon>${imagePath}/wifi-vertical.svg</networkIcon> 
         </batteryIndicator>
