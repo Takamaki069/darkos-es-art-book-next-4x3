@@ -1,7 +1,9 @@
 <!--
-theme name:    Art Book Next
-author:        Anthony Caccese
-license:       creative commons CC-BY-NC-SA
+theme name:    			dArkOS ES Art Book Next 4x3
+author:        			AnubisWithCoffee
+original theme name:    Art Book Next
+original author:        Anthony Caccese
+license:       			creative commons CC-BY-NC-SA
 -->
 <theme defaultTransition="instant">
     <formatVersion>7</formatVersion>
@@ -19,7 +21,7 @@ license:       creative commons CC-BY-NC-SA
         <imagePath>./resource/images</imagePath>
         <logoPath>./resource/logo</logoPath>
         <fontPath>./resource/fonts</fontPath>
-        <footerFontSize>0.0265</footerFontSize>
+        <footerFontSize>0.02915</footerFontSize>
     </variables>
 
     <!-- color scheme -->
@@ -47,7 +49,7 @@ license:       creative commons CC-BY-NC-SA
         <include name="font1" displayName="PretendardGOV">${langPath}/font1.xml</include>
         <include name="font2" displayName="NanumSquareNeo">${langPath}/font2.xml</include>
         <include name="font3" displayName="Oxygen">${langPath}/font3.xml</include>
-    </subset>    
+    </subset>
 
     <!-- system image path options -->
     <subset name="system-view-image" displayName="System View: image">
@@ -107,45 +109,50 @@ license:       creative commons CC-BY-NC-SA
     </subset>
 
     <!-- font size -->
-    
 
     <!-- generic features on screen itself -->
     <view name="screen">
         <controllerActivity name="controllerActivity">
             <visible>false</visible>
         </controllerActivity>
+
+        <!-- Clock -->
         <text name="clock">
             <color>${statusBarIconColor}</color>
             <fontPath>${fontPath}/${fontLight}</fontPath>
-            <fontSize>0.031</fontSize>
+            <fontSize>0.0341</fontSize>
             <pos>0.80 0.0053</pos>
             <size>0.18 0.058</size>
             <zIndex>50</zIndex>
             <alignment>right</alignment>
             <verticalAlignment>center</verticalAlignment>
         </text>
+
+        <!-- Battery and Wi-Fi indicators -->
         <batteryIndicator name="batteryIndicator">
             <color>${statusBarIconColor}</color>
-            <fontSize>0.031</fontSize>
+            <fontSize>0.0341</fontSize>
             <itemSpacing>0.02</itemSpacing>
             <pos>0.0133 0.0087</pos>
-            <size>0.25 0.059</size>
+            <size>0.39 0.059</size>
             <alignment>left</alignment>
-            <networkIcon>${imagePath}/wifi-vertical.svg</networkIcon> 
+            <networkIcon>${imagePath}/wifi-vertical.svg</networkIcon>
         </batteryIndicator>
     </view>
 
-    <!-- generic features on system select view-->
+    <!-- generic features on system select view -->
     <view name="system">
         <text name="logoText">
-            <fontSize>0.0875</fontSize>
+            <fontSize>0.09625</fontSize>
         </text>
+
         <text name="systemInfo">
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${systemInfoFontSize}</fontSize>
             <color>${systemLogoColor}</color>
             <zIndex>50</zIndex>
         </text>
+
         <image name="help-background" extra="static">
             <origin>0 1</origin>
             <pos>0 1</pos>
@@ -155,7 +162,10 @@ license:       creative commons CC-BY-NC-SA
             <color>000000</color>
             <zIndex>49</zIndex>
         </image>
+
         <helpsystem name="help">
+            <origin>0.5 0.5</origin>
+            <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${footerFontSize}</fontSize>
             <textColor>${systemLogoColor}</textColor>
@@ -173,14 +183,16 @@ license:       creative commons CC-BY-NC-SA
             <color>${gamelistListLogoColor}</color>
             <zIndex>5</zIndex>
         </image>
+
         <text name="logoText">
             <fontPath>${fontLogo}</fontPath>
             <forceUppercase>true</forceUppercase>
             <lineSpacing>1</lineSpacing>
             <alignment>center</alignment>
             <size>0.359375 0.104166666666667</size>
-            <fontSize>0.05</fontSize>
+            <fontSize>0.055</fontSize>
         </text>
+
         <image name="background" extra="true">
             <origin>0 0</origin>
             <pos>0 0</pos>
@@ -190,12 +202,16 @@ license:       creative commons CC-BY-NC-SA
             <zIndex>0</zIndex>
             <color>${backgroundColor}</color>
         </image>
+
         <helpsystem name="help">
+            <origin>0.5 0.5</origin>
+            <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${footerFontSize}</fontSize>
             <textColor>${systemLogoColor}</textColor>
             <iconColor>${systemLogoColor}</iconColor>
         </helpsystem>
+
         <image name="help-background" extra="static">
             <origin>0 1</origin>
             <pos>0 1</pos>
@@ -205,6 +221,7 @@ license:       creative commons CC-BY-NC-SA
             <color>000000</color>
             <zIndex>49</zIndex>
         </image>
+
         <textlist name="gamelist">
             <origin>0 0</origin>
             <fontPath>${fontPath}/${fontBold}</fontPath>
@@ -215,9 +232,10 @@ license:       creative commons CC-BY-NC-SA
             <secondaryColor>${gamelistListTextlistUnselectedColor}</secondaryColor>
             <scrollSound>./resource/sounds/scroll.wav</scrollSound>
             <zIndex>5</zIndex>
-            <!-- <fontSize>0.038</fontSize> -->
-            <!-- <linespacing>1.5125</linespacing>  -->
+            <!-- <fontSize>0.0418</fontSize> -->
+            <!-- <linespacing>1.5125</linespacing> -->
         </textlist>
+
         <image name="gamelist-background" extra="true">
             <origin>0 0</origin>
             <path>${spacerImage}</path>
@@ -226,13 +244,16 @@ license:       creative commons CC-BY-NC-SA
             <zIndex>4</zIndex>
         </image>
     </view>
+
     <view name="basic">
         <image name="logo">
             <pos>0.5 0.11875</pos>
         </image>
+
         <text name="logoText">
             <pos>0.5 0.11875</pos>
         </text>
+
         <textlist name="gamelist">
             <origin>0.5 0</origin>
             <alignment>center</alignment>
@@ -240,23 +261,30 @@ license:       creative commons CC-BY-NC-SA
             <size>0.84375 0.725</size>
             <fontSize>${gamelistFontSize}</fontSize>
         </textlist>
+
         <image name="gamelist-background" extra="true">
             <size>1 1</size>
         </image>
+
         <helpsystem name="help">
+            <origin>0.5 0.5</origin>
+            <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${footerFontSize}</fontSize>
             <textColor>${systemLogoColor}</textColor>
             <iconColor>${systemLogoColor}</iconColor>
         </helpsystem>
     </view>
+
     <view name="detailed,video">
         <image name="logo">
             <pos>0.25 0.11875</pos>
         </image>
+
         <text name="logoText">
             <pos>0.25 0.11875</pos>
         </text>
+
         <textlist name="gamelist">
             <origin>0 0</origin>
             <alignment>left</alignment>
@@ -264,6 +292,7 @@ license:       creative commons CC-BY-NC-SA
             <size>0.375 0.725</size>
             <fontSize>${gamelistFontSize}</fontSize>
         </textlist>
+
         <text
             name="md_lbl_rating,md_lbl_developer,md_developer,md_lbl_publisher,md_publisher,md_lbl_playcount,md_playcount,md_lbl_lastplayed,md_lbl_players,md_players,md_lbl_releasedate,md_lbl_genre,md_genre,n,md_name,md_lbl_gametime,md_gametime">
             <fontPath>${fontPath}/${fontBold}</fontPath>
@@ -273,6 +302,7 @@ license:       creative commons CC-BY-NC-SA
             <color>${gamelistListMetadataColor}</color>
             <forceUppercase>true</forceUppercase>
         </text>
+
         <datetime name="md_releasedate,md_lastplayed">
             <fontPath>${fontPath}/${fontBold}</fontPath>
             <origin>0 0.5</origin>
@@ -282,6 +312,7 @@ license:       creative commons CC-BY-NC-SA
             <forceUppercase>true</forceUppercase>
             <format>%Y-%m-%d</format>
         </datetime>
+
         <rating name="md_rating">
             <origin>0 0.5</origin>
             <!-- <pos>1 1</pos> -->
@@ -289,6 +320,7 @@ license:       creative commons CC-BY-NC-SA
             <filledPath>${imagePath}/icon-star-filled.svg</filledPath>
             <unfilledPath>${imagePath}/icon-star-unfilled.svg</unfilledPath>
         </rating>
+
         <image
             name="md_releasedate_icon,md_players_icon,md_developer_icon,md_publisher_icon,md_genre_icon,md_lastplayed_icon,md_playcount_icon,md_gametime_icon"
             extra="true">
@@ -296,30 +328,39 @@ license:       creative commons CC-BY-NC-SA
             <pos>1 1</pos>
             <color>${gamelistListMetadataIconColor}</color>
         </image>
+
         <image name="md_releasedate_icon">
             <path>${imagePath}/icon-releasedate.svg</path>
         </image>
+
         <image name="md_players_icon">
             <path>${imagePath}/icon-players.svg</path>
         </image>
+
         <image name="md_playcount_icon">
             <path>${imagePath}/icon-playcount.svg</path>
         </image>
+
         <image name="md_gametime_icon">
             <path>${imagePath}/icon-gametime.svg</path>
         </image>
+
         <image name="md_lastplayed_icon">
             <path>${imagePath}/icon-lastplayed.svg</path>
         </image>
+
         <image name="md_genre_icon">
             <path>${imagePath}/icon-genre.svg</path>
         </image>
+
         <image name="md_developer_icon">
             <path>${imagePath}/icon-developer.svg</path>
         </image>
+
         <image name="md_publisher_icon">
             <path>${imagePath}/icon-publisher.svg</path>
         </image>
+
         <text name="md_description">
             <fontPath>${fontPath}/${fontRegular}</fontPath>
             <fontSize>${gameDescFontSize}</fontSize>
@@ -327,24 +368,30 @@ license:       creative commons CC-BY-NC-SA
             <color>${gamelistListDescriptionColor}</color>
             <forceUppercase>false</forceUppercase>
         </text>
+
         <image name="game-metadata-background" extra="true">
             <path>${spacerImage}</path>
             <tile>true</tile>
             <color>${gamelistListMetadataBackgroundColor}</color>
         </image>
+
         <helpsystem name="help">
+            <origin>0.5 0.5</origin>
+            <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${footerFontSize}</fontSize>
             <textColor>${systemLogoColor}</textColor>
             <iconColor>${systemLogoColor}</iconColor>
         </helpsystem>
     </view>
+
     <view name="detailed">
         <image name="md_image">
             <origin>0.5 0.5</origin>
             <zIndex>3</zIndex>
         </image>
     </view>
+
     <view name="video">
         <video name="md_video">
             <origin>0.5 0.5</origin>
@@ -355,18 +402,21 @@ license:       creative commons CC-BY-NC-SA
             <zIndex>3</zIndex>
         </video>
     </view>
+
     <view name="menu">
         <menuText name="menutitle">
             <fontPath>${fontPath}/${fontBold}</fontPath>
             <fontSize>${menuTitleFontSize}</fontSize>
             <color>ffffff</color>
         </menuText>
+
         <menuText name="menufooter">
             <fontPath>${fontPath}/${fontLight}</fontPath>
             <fontSize>${footerFontSize}</fontSize>
             <lineSpacing>0.4</lineSpacing>
             <color>ffffff77</color>
         </menuText>
+
         <menuText name="menutext">
             <fontPath>${fontPath}/${fontBold}</fontPath>
             <fontSize>${menuTextFontSize}</fontSize>
@@ -374,11 +424,13 @@ license:       creative commons CC-BY-NC-SA
             <separatorColor>ffffff11</separatorColor>
             <selectedColor>ffffff</selectedColor>
         </menuText>
+
         <menuTextSmall name="menutextsmall">
             <fontPath>${fontPath}/${fontBold}</fontPath>
             <fontSize>${menuTextFontSize}</fontSize>
             <color>ffffff77</color>
         </menuTextSmall>
+
         <menuGroup name="menugroup">
             <fontPath>${fontPath}/${fontRegular}</fontPath>
             <fontSize>${menutitleFontSize}</fontSize>
@@ -387,14 +439,17 @@ license:       creative commons CC-BY-NC-SA
             <backgroundColor>00000000</backgroundColor>
             <lineSpacing>2.5</lineSpacing>
         </menuGroup>
+
         <menuTextEdit name="menutextedit">
             <inactive>${imagePath}/menu-textinput.png</inactive>
             <active>${imagePath}/menu-textinput-active.png</active>
         </menuTextEdit>
+
         <menuBackground name="menubg">
             <color>${menuBackgroundColor}</color>
             <cornerSize>20 20</cornerSize>
         </menuBackground>
+
         <menuIcons name="menuicons">
             <iconSystem>${imagePath}/menu-icon-system.svg</iconSystem>
             <iconBrightnessctl>${imagePath}/Brightnessctl.png</iconBrightnessctl>
