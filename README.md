@@ -21,7 +21,7 @@ I'll continue updating the theme whenever time permits. All original licensing r
 - **Expanded System Support:** Additional systems and platforms not included in the original theme.
 - **Improved Readability:** Larger, clearer text and improved positioning of interface elements.
 - **Updated Interface:** Adjustments to system icons, clock positioning and on-screen help.
-- **Modern Compatibility:** Improvements aimed at newer ArkOS and dArkOS implementations.
+- **Modern Compatibility:** Improvements aimed at newer ArkOS, dArkOS & DavOS implementations.
 
 ## Compatibility
 
@@ -29,6 +29,7 @@ This theme is primarily developed with the following operating systems in mind:
 
 - [dArkOSen](https://github.com/djparentx/dArkOSen-R36S)
 - [(d)ArkOS4Clone](https://github.com/lcdyk0517/arkos4clone)
+- [DavOS](https://www.patreon.com/cw/djparent)
 
 Particularly focused on the R36 series of handhelds.
 
