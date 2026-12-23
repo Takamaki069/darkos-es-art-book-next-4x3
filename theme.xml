@@ -154,6 +154,7 @@ license:       			creative commons CC-BY-NC-SA
         </text>
 
         <image name="help-background" extra="static">
+            <visible>false</visible>
             <origin>0 1</origin>
             <pos>0 1</pos>
             <size>1 0.062</size>
@@ -164,6 +165,7 @@ license:       			creative commons CC-BY-NC-SA
         </image>
 
         <helpsystem name="help">
+            <visible>false</visible>
             <origin>0.5 0.5</origin>
             <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
@@ -204,6 +206,7 @@ license:       			creative commons CC-BY-NC-SA
         </image>
 
         <helpsystem name="help">
+            <visible>false</visible>
             <origin>0.5 0.5</origin>
             <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
@@ -213,6 +216,7 @@ license:       			creative commons CC-BY-NC-SA
         </helpsystem>
 
         <image name="help-background" extra="static">
+            <visible>false</visible>
             <origin>0 1</origin>
             <pos>0 1</pos>
             <size>1 0.062</size>
@@ -267,6 +271,7 @@ license:       			creative commons CC-BY-NC-SA
         </image>
 
         <helpsystem name="help">
+            <visible>false</visible>
             <origin>0.5 0.5</origin>
             <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
@@ -376,6 +381,7 @@ license:       			creative commons CC-BY-NC-SA
         </image>
 
         <helpsystem name="help">
+            <visible>false</visible>
             <origin>0.5 0.5</origin>
             <pos>0.5 0.97</pos>
             <fontPath>${fontPath}/${fontLight}</fontPath>
