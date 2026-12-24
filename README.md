@@ -48,12 +48,14 @@ The theme should also work with other ArkOS and dArkOS installations, although s
 - Dragon 32/64
 - GameTank
 - HBMAME
+- Kodi
 - MakeCode Arcade
 - Native32
 - Puzzlescript
 - Pymo
 - SPMP8000
 - Vircon32
+- Zeebo
 
 ### System Fixes
 
